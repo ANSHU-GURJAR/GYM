@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VORTEX - Premium Luxury Gym & Fitness Club. Experience world-class training, state-of-the-art facilities, and elite coaching.">
+    <title>VORTEX | Ultra Premium Fitness Club</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ULTIMATE PREMIUM AMBIENT GLOWS (With Parallax) -->
+    <div class="ambient-glow glow-1 parallax" data-speed="0.2"></div>
+    <div class="ambient-glow glow-2 parallax" data-speed="-0.1"></div>
+    <div class="ambient-glow glow-3 parallax" data-speed="0.15"></div>
+
+    <!-- 1. ANIMATED LOADER -->
+    <div id="preloader" class="preloader">
+        <div class="loader-content">
+            <div class="loader-logo">VORTEX<span>.</span></div>
+            <div class="loader-bar-container">
+                <div class="loader-bar" id="loaderBar"></div>
+            </div>
+            <div class="loader-text" id="loaderPercent">0%</div>
+        </div>
+    </div>
+
+    <!-- CUSTOM CURSOR GLOW -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- SCROLL PROGRESS BAR -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- 2. STICKY NAVBAR -->
+    <header class="main-header" id="mainHeader">
+        <div class="nav-container">
+            <a href="#" class="logo">VORTEX<span>.</span></a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#programs" class="nav-link">Programs</a>
+                <a href="#trainers" class="nav-link">Trainers</a>
+                <a href="#membership" class="nav-link">Membership</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#schedule" class="nav-link">Schedule</a>
+                <a href="#blog" class="nav-link">Blog</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <div class="nav-auth-mobile">
+                    <a href="#" class="btn btn-text">Login</a>
+                    <a href="#membership" class="btn btn-primary magnetic-btn shine-effect">Join Now</a>
+                </div>
+            </nav>
+
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+                <a href="#" class="btn btn-text desktop-only">Login</a>
+                <a href="#membership" class="btn btn-primary magnetic-btn shine-effect desktop-only">Join Now</a>
+                <button class="mobile-menu-toggle" id="menuToggle" aria-label="Open Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. HERO SECTION (Cinematic Video Background) -->
+    <section id="home" class="hero-section">
+        <div class="hero-video-overlay"></div>
+        <!-- HD Gym Video looping in background -->
+        <video autoplay muted loop playsinline class="hero-video-bg">
+            <source src="https://cdn.pixabay.com/video/2020/08/17/47372-450130986_large.mp4" type="video/mp4">
+        </video>
+        
+        <div class="hero-container container">
+            <div class="hero-content parallax" data-speed="-0.3">
+                <h1 class="hero-title">TRANSFORM YOUR <span class="text-gradient">BODY</span><br>ELEVATE YOUR <span class="typing-text text-gradient" id="typingElement"></span></h1>
+                <p class="hero-subtitle">Step into a realm of luxury training environments, elite performance coaches, and state-of-the-art bio-harmonic architecture designed for champions.</p>
+                <div class="hero-btns">
+                    <a href="#membership" class="btn btn-primary magnetic-btn shine-effect btn-glow">Join Now</a>
+                    <a href="#calculators" class="btn btn-secondary magnetic-btn">Free Trial</a>
+                </div>
+            </div>
+            
+            <!-- Statistics Row inside Hero -->
+            <div class="hero-stats grid grid-4 parallax" data-speed="-0.1">
+                <div class="stat-card glass-card tilt-card">
+                    <h3 class="stat-number" data-target="5000">0</h3>
+                    <p class="stat-label">Active Members</p>
+                </div>
+                <div class="stat-card glass-card tilt-card">
+                    <h3 class="stat-number" data-target="25">0</h3>
+                    <p class="stat-label">Elite Trainers</p>
+                </div>
+                <div class="stat-card glass-card tilt-card">
+                    <h3 class="stat-number" data-target="15">0</h3>
+                    <p class="stat-label">Years Experience</p>
+                </div>
+                <div class="stat-card glass-card tilt-card">
+                    <h3 class="stat-number" data-target="50">0</h3>
+                    <p class="stat-label">Fitness Classes</p>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-down-indicator magnetic-btn" aria-label="Scroll Down">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </a>
+    </section>
+
+    <!-- 4. ABOUT GYM (With Infinite Marquee Text) -->
+    <section id="about" class="about-section section-padding scroll-reveal" style="position: relative; overflow: hidden;">
+        <!-- Infinite Marquee Outline Text -->
+        <div class="marquee-bg parallax" data-speed="0.1">
+            <div class="marquee-track">
+                <span>NO EXCUSES • PUSH YOUR LIMITS • DOMINATE • </span>
+                <span>NO EXCUSES • PUSH YOUR LIMITS • DOMINATE • </span>
+            </div>
+        </div>
+
+        <div class="container grid grid-2 align-center">
+            <div class="about-image-wrapper">
+                <div class="premium-image-frame tilt-card">
+                    <div class="image-placeholder" style="background: url('https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=1000&auto=format&fit=crop') center/cover no-repeat; height: 500px; border-radius: 12px; box-shadow: var(--premium-shadow);">
+                        <div style="position:absolute; bottom:0; left:0; width: 100%; padding: 20px; background: linear-gradient(to top, rgba(0,0,0,0.9), transparent); color:#fff; font-weight:700;">PREMIUM WORKOUT SPACE</div>
+                    </div>
+                </div>
+            </div>
+            <div class="about-content parallax" data-speed="0.05">
+                <span class="section-tag text-gradient">THE ULTIMATE FORGE</span>
+                <h2 class="section-title">WHO WE ARE</h2>
+                <p class="section-desc text-muted">VORTEX is not just a gym; it is a premium wellness eco-system built for individuals who demand high performance out of life. We blend luxury design elements with cutting-edge athletic engineering.</p>
+                
+                <div class="about-pillars mt-4">
+                    <div class="pillar-item">
+                        <h4>Our Mission</h4>
+                        <p class="text-muted">To engineer bespoke fitness frameworks that elevate human physical output, vitality, and structural longevity.</p>
+                    </div>
+                    <div class="pillar-item">
+                        <h4>Our Vision</h4>
+                        <p class="text-muted">To be globally recognized as the golden benchmark for premium, result-driven lifestyle transformations.</p>
+                    </div>
+                    <div class="pillar-item">
+                        <h4>Core Values</h4>
+                        <p class="text-muted">Uncompromising Quality, Dynamic Progression, Scientific Authenticity, and Radical Community Accountability.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. WHY CHOOSE US (All 6 Cards Added Back) -->
+    <section class="why-section section-padding bg-secondary scroll-reveal">
+        <div class="container text-center">
+            <span class="section-tag text-gradient">ADVANTAGES</span>
+            <h2 class="section-title">WHY CHOOSE VORTEX</h2>
+            
+            <div class="grid grid-3 mt-5">
+                <div class="feature-card glass-card tilt-card">
+                    <div class="icon-box text-gradient">🎖️</div>
+                    <h3>Certified Trainers</h3>
+                    <p class="text-muted">Direct instruction and biomechanics oversight from Olympic and IFBB Pro level practitioners.</p>
+                </div>
+                <div class="feature-card glass-card tilt-card">
+                    <div class="icon-box text-gradient">⚙️</div>
+                    <h3>Modern Equipment</h3>
+                    <p class="text-muted">Biomedically optimized selectorized pin-loaded stacks and custom-forged steel plate loads.</p>
+                </div>
+                <div class="feature-card glass-card tilt-card">
+                    <div class="icon-box text-gradient">🥗</div>
+                    <h3>Nutrition Support</h3>
+                    <p class="text-muted">Custom micronutrient frameworks and metabolic rate evaluations updated monthly.</p>
+                </div>
+                <div class="feature-card glass-card tilt-card">
+                    <div class="icon-box text-gradient">🎯</div>
+                    <h3>Personal Coaching</h3>
+                    <p class="text-muted">1-on-1 private target accountability matrices engineered uniquely to your work-life style.</p>
+                </div>
+                <div class="feature-card glass-card tilt-card">
+                    <div class="icon-box text-gradient">⚡</div>
+                    <h3>Cardio Zone</h3>
+                    <p class="text-muted">Slat-belt tech treadmills, climbmills, and air-resistance rowers with custom biometric feedback loops.</p>
+                </div>
+                <div class="feature-card glass-card tilt-card">
+                    <div class="icon-box text-gradient">🧘</div>
+                    <h3>Yoga Studio</h3>
+                    <p class="text-muted">Sound-insulated sanctuary utilizing localized clean air purification and circadian adaptive lighting options.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. OUR PROGRAMS (All 12 Real Images Added Back) -->
+    <section id="programs" class="programs-section section-padding scroll-reveal">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-tag text-gradient">CURATED WORKFLOWS</span>
+                <h2 class="section-title">ELITE TRAINING PROGRAMS</h2>
+            </div>
+            
+            <div class="grid grid-4 mt-5">
+                <div class="program-card glass-card tilt-card">
+                    <div class="program-img-placeholder" style="background: url('https://images.unsplash.com/photo-1581009137042-c552e485697a?q=80&w=600&auto=format&fit=crop') center/cover;"></div>
+                    <div class="program-info">
+                        <h3>Strength Training</h3>
+                        <p class="text-muted">Build raw torque power thresholds, absolute muscle density, and neurological joint output.</p>
+                        <a href="#contact" class="btn-text-link">Learn More ➔</a>
+                    </div>
+                </div>
+                <div class="program-card glass-card tilt-card">
+                    <div class="program-img-placeholder" style="background: url('https://images.unsplash.com/photo-1601422407692-ec4eeec1d9b3?q=80&w=600&auto=format&fit=crop') center/cover;"></div>
+                    <div class="program-info">
+                        <h3>Weight Loss</h3>
+                        <p class="text-muted">Targeted scientific conditioning designed to maximize post-exercise lipolysis oxygen debt consumption.</p>
+                        <a href="#contact" class="btn-text-link">Learn More ➔</a>
+                    </div>
+                </div>
+                <div class="program-card glass-card tilt-card">
+                    <div class="program-img-placeholder" style="background: url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=600&auto=format&fit=crop') center/cover;"></div>
+                    <div class="program-info">
+                        <h3>Muscle Gain</h3>
+                        <p class="text-muted">Hypertrophy optimization structures mapped to progressive mechanical overload thresholds.</p>
+                        <a href="#contact" class="btn-text-link">Learn More ➔</a>
+                    </div>
+                </div>
+                <div class="program-card glass-card tilt-card">
+                    <div class="program-img-placeholder" style="background: url('https://images.unsplash.com/photo-1526506114642-999335a96db4?q=80&w=600&auto=format&fit=crop') center/cover;"></div>
+                    <div class="program-info">
+                        <h3>Bodybuilding</h3>
+                        <p class="text-muted">Symmetrical aesthetics mapping, conditioning preparation protocols, and posing mechanics.</p>
+                        <a href="#contact" class="btn-text-link">Learn More ➔</a>
+                    </div>
+                </div>
+                <div class="program-card glass-card tilt-card">
+                    <div class="program-img-placeholder" style="background: url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=600&auto=format&fit=crop') center/cover;"></div>
+                    <div class="program-info">
+                        <h3>CrossFit</h3>
+                        <p class="text-muted">High-power functional variations performed with demanding physical speeds in a true competitive environment.</p>
+                        <a href="#contact" class="btn-text-link">Learn More ➔</a>
+                    </div>
+                </div>
+                <div class="program-card glass-card tilt-card">
+                    <div class="program-img-placeholder" style="background: url('https://images.unsplash.com/photo-1599058917765-a780eda07a3e?q=80&w=600&auto=format&fit=crop') center/cover;"></div>
+                    <div class="program-info">
+                        <h3>HIIT</h3>
+                        <p class="text-muted">Short, explosive systemic burst intervals to unlock cardiovascular VO2-Max enhancement variables.</p>
+                        <a href="#contact" class="btn-text-link">Learn More ➔</a>
+                    </div>
+                </div>
+                <div class="program-card glass-card tilt-card">
+                    <div class="program-img-placeholder" style="background: url('https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=600&auto=format&fit=crop') center/cover;"></div>
+                    <div class="program-info">
+                        <h3>Yoga</h3>
+                        <p class="text-muted">Deep tissue fascial release work coupled with progressive kinetic control and breathing balance strategies.</p>
+                        <a href="#contact" class="btn-text-link">Learn More ➔</a>
+                    </div>
+                </div>
+                <div class="program-card glass-card tilt-card">
+                    <div class="program-img-placeholder" style="background: url('https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=600&auto=format&fit=crop') center/cover;"></div>
+                    <div class="program-info">
+                        <h3>Zumba</h3>
+                        <p class="text-muted">Dynamic high-energy rhythmic aerobic integrations built to enhance synchronization and overall endurance capacity.</p>
+                        <a href="#contact" class="btn-text-link">Learn More ➔</a>
+                    </div>
+                </div>
+                <div class="program-card glass-card tilt-card">
+                    <div class="program-img-placeholder" style="background: url('https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=600&auto=format&fit=crop') center/cover;"></div>
+                    <div class="program-info">
+                        <h3>Cardio</h3>
+                        <p class="text-muted">Aerobic endurance baseline modeling designed for optimized lipid utilization profiles and energetic stamina.</p>
+                        <a href="#contact" class="btn-text-link">Learn More ➔</a>
+                    </div>
+                </div>
+                <div class="program-card glass-card tilt-card">
+                    <div class="program-img-placeholder" style="background: url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=600&auto=format&fit=crop') center/cover;"></div>
+                    <div class="program-info">
+                        <h3>Functional Training</h3>
+                        <p class="text-muted">Multi-planar kinetic chain conditioning designed to perfect natural motor control systems.</p>
+                        <a href="#contact" class="btn-text-link">Learn More ➔</a>
+                    </div>
+                </div>
+                <div class="program-card glass-card tilt-card">
+                    <div class="program-img-placeholder" style="background: url('https://images.unsplash.com/photo-1574680096145-d05b474e2155?q=80&w=600&auto=format&fit=crop') center/cover;"></div>
+                    <div class="program-info">
+                        <h3>Personal Training</h3>
+                        <p class="text-muted">Dedicated, individualized elite sports-science monitoring and targeted physical execution blueprints.</p>
+                        <a href="#contact" class="btn-text-link">Learn More ➔</a>
+                    </div>
+                </div>
+                <div class="program-card glass-card tilt-card">
+                    <div class="program-img-placeholder" style="background: url('https://images.unsplash.com/photo-1521804906057-1df8fdb718b7?q=80&w=600&auto=format&fit=crop') center/cover;"></div>
+                    <div class="program-info">
+                        <h3>Powerlifting</h3>
+                        <p class="text-muted">Mastery of the clean compound execution arcs: Squat, Bench Press, and Deadlift mechanical efficiency.</p>
+                        <a href="#contact" class="btn-text-link">Learn More ➔</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7 & 16. FITNESS CALCULATORS SECTION -->
+    <section id="calculators" class="calculator-section section-padding bg-secondary scroll-reveal">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-tag text-gradient">DIAGNOSTIC CORE</span>
+                <h2 class="section-title">METABOLIC DATA ENGINES</h2>
+            </div>
+
+            <div class="calc-tabs mt-5">
+                <button class="calc-tab-btn magnetic-btn active" onclick="switchCalc('bmi')">BMI Engine</button>
+                <button class="calc-tab-btn magnetic-btn" onclick="switchCalc('calories')">Calorie Burn</button>
+                <button class="calc-tab-btn magnetic-btn" onclick="switchCalc('protein')">Macronutrient Protein</button>
+                <button class="calc-tab-btn magnetic-btn" onclick="switchCalc('water')">Hydration Scale</button>
+            </div>
+
+            <div class="calculator-display-box glass-card tilt-card mt-4">
+                <!-- BMI ENGINE -->
+                <div id="calc-bmi" class="calc-module active">
+                    <h3>Body Mass Index Dashboard</h3>
+                    <div class="grid grid-2 mt-3">
+                        <div class="input-group">
+                            <label>Height (cm)</label>
+                            <input type="number" id="bmi-height" placeholder="e.g. 175">
+                        </div>
+                        <div class="input-group">
+                            <label>Weight (kg)</label>
+                            <input type="number" id="bmi-weight" placeholder="e.g. 70">
+                        </div>
+                    </div>
+                    <button class="btn btn-primary magnetic-btn shine-effect mt-3" onclick="calculateBMI()">Analyze Output</button>
+                    <div class="calc-result" id="bmi-result"></div>
+                </div>
+
+                <!-- CALORIE ENGINE -->
+                <div id="calc-calories" class="calc-module">
+                    <h3>Basal Metabolic Rate & TDEE</h3>
+                    <div class="grid grid-3 mt-3">
+                        <div class="input-group">
+                            <label>Age (years)</label>
+                            <input type="number" id="cal-age" placeholder="25">
+                        </div>
+                        <div class="input-group">
+                            <label>Weight (kg)</label>
+                            <input type="number" id="cal-weight" placeholder="70">
+                        </div>
+                        <div class="input-group">
+                            <label>Height (cm)</label>
+                            <input type="number" id="cal-height" placeholder="175">
+                        </div>
+                    </div>
+                    <div class="input-group mt-3">
+                        <label>Weekly Activity Load</label>
+                        <select id="cal-activity">
+                            <option value="1.2">Sedentary (No formal training)</option>
+                            <option value="1.375">Light Activity (1-3 days/wk)</option>
+                            <option value="1.55">Moderate Output (3-5 days/wk)</option>
+                            <option value="1.725">Heavy Performance (6-7 elite sessions/wk)</option>
+                        </select>
+                    </div>
+                    <button class="btn btn-primary magnetic-btn shine-effect mt-3" onclick="calculateCalories()">Analyze Output</button>
+                    <div class="calc-result" id="calories-result"></div>
+                </div>
+
+                <!-- PROTEIN ENGINE -->
+                <div id="calc-protein" class="calc-module">
+                    <h3>Daily Required Protein Scale</h3>
+                    <div class="grid grid-2 mt-3">
+                        <div class="input-group">
+                            <label>Total Body Weight (kg)</label>
+                            <input type="number" id="prot-weight" placeholder="75">
+                        </div>
+                        <div class="input-group">
+                            <label>Target Archetype Goal</label>
+                            <select id="prot-goal">
+                                <option value="1.2">Maintenance Vitality (1.2g/kg)</option>
+                                <option value="1.6">Lean Muscle Accretion (1.6g/kg)</option>
+                                <option value="2.2">Elite Strength & Hypertrophy Focus (2.2g/kg)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary magnetic-btn shine-effect mt-3" onclick="calculateProtein()">Analyze Output</button>
+                    <div class="calc-result" id="protein-result"></div>
+                </div>
+
+                <!-- WATER ENGINE -->
+                <div id="calc-water" class="calc-module">
+                    <h3>Hydration Fluid Volume Metric</h3>
+                    <div class="grid grid-2 mt-3">
+                        <div class="input-group">
+                            <label>Body Mass (kg)</label>
+                            <input type="number" id="water-weight" placeholder="70">
+                        </div>
+                        <div class="input-group">
+                            <label>Daily Physical Intensity Duration (Minutes)</label>
+                            <input type="number" id="water-time" placeholder="60">
+                        </div>
+                    </div>
+                    <button class="btn btn-primary magnetic-btn shine-effect mt-3" onclick="calculateWater()">Analyze Output</button>
+                    <div class="calc-result" id="water-result"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. MEMBERSHIP PLANS -->
+    <section id="membership" class="membership-section section-padding scroll-reveal">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-tag text-gradient">TIER ARCHEPLAY</span>
+                <h2 class="section-title">MEMBERSHIP ACCESS ALLOCATIONS</h2>
+            </div>
+
+            <div class="grid grid-3 mt-5 align-center">
+                <div class="pricing-card glass-card tilt-card">
+                    <span class="plan-badge-low">STANDARD ACCESS</span>
+                    <h3 class="plan-name">Basic Plan</h3>
+                    <div class="plan-price">$49<span>/mo</span></div>
+                    <ul class="plan-features">
+                        <li>✓ Access to global standard gym floors</li>
+                        <li>✓ Locker room access & shower blocks</li>
+                        <li>✓ Free Open High-Speed Wi-Fi framework</li>
+                        <li>✗ Elite Olympic Coaching Access</li>
+                        <li>✗ Biometric Nutritional Strategy Matrix</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-secondary magnetic-btn full-width mt-4">Join Now</a>
+                </div>
+
+                <div class="pricing-card glass-card tilt-card premium-highlight">
+                    <div class="popular-tag">MOST POPULAR ACCESS</div>
+                    <span class="plan-badge-gold">ELITE BIO-CHAIN</span>
+                    <h3 class="plan-name">Standard Plan</h3>
+                    <div class="plan-price">$89<span>/mo</span></div>
+                    <ul class="plan-features">
+                        <li>✓ 24/7 Unlimited Facility Access</li>
+                        <li>✓ All Tier 1 Group Athletic Form Classes</li>
+                        <li>✓ Complete Steam Room & Wet Recovery Suites</li>
+                        <li>✓ 2 Private Initial Biomechanical Audits</li>
+                        <li>✓ Full Micro Nutritional Support Mapping</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary magnetic-btn shine-effect btn-glow full-width mt-4">Join Now</a>
+                </div>
+
+                <div class="pricing-card glass-card tilt-card">
+                    <span class="plan-badge-high">VIP ULTRA</span>
+                    <h3 class="plan-name">Premium Plan</h3>
+                    <div class="plan-price">$149<span>/mo</span></div>
+                    <ul class="plan-features">
+                        <li>✓ All Core Access + Full VIP Isolation Zones</li>
+                        <li>✓ Unlimited Elite Level 1-on-1 Personal Training</li>
+                        <li>✓ Private Infrared Key-Lockers & Laundry Loop</li>
+                        <li>✓ Unlimited Protein Bar Smoothie Drinks Allocation</li>
+                        <li>✓ Complete Bi-weekly Metabolic Fluid Screenings</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-secondary magnetic-btn full-width mt-4">Join Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 17. PRICING COMPARISON TABLE -->
+    <section class="comparison-section section-padding bg-secondary scroll-reveal">
+        <div class="container">
+            <div class="text-center">
+                <h3 class="section-title">DEEP MATRIX COMPARISON</h3>
+                <p class="text-muted">A clear, fine-grain analytical structural layout of tier capabilities.</p>
+            </div>
+            
+            <div class="responsive-table-container mt-4 glass-card tilt-card" style="padding: 0; overflow: hidden;">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Structural Asset Metrics</th>
+                            <th>Basic ($49)</th>
+                            <th>Standard ($89)</th>
+                            <th>Premium ($149)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Facility Access Open Hours</td>
+                            <td>Standard Times</td>
+                            <td>24/7 Access</td>
+                            <td>24/7 Priority Access</td>
+                        </tr>
+                        <tr>
+                            <td>Custom Metabolic Diagnostics</td>
+                            <td>✗ Not Included</td>
+                            <td>Initial Assessment</td>
+                            <td>Bi-weekly Tracking</td>
+                        </tr>
+                        <tr>
+                            <td>Group Fitness Class Reservations</td>
+                            <td>✗ Pay Per Class</td>
+                            <td>Unlimited Free Access</td>
+                            <td>Priority Reserved Seating</td>
+                        </tr>
+                        <tr>
+                            <td>Luxury Towel & Steam Loop Service</td>
+                            <td>✗ Not Included</td>
+                            <td>✓ Included</td>
+                            <td>✓ Elite Private Service</td>
+                        </tr>
+                        <tr>
+                            <td>Protein Bar Nutrition Allocation</td>
+                            <td>✗ Not Included</td>
+                            <td>10% Discount Profile</td>
+                            <td>Unlimited Complimentary Items</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. MEET OUR TRAINERS -->
+    <section id="trainers" class="trainers-section section-padding scroll-reveal">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-tag text-gradient">ARCHITECTS OF FORM</span>
+                <h2 class="section-title">ELITE COACHING FOUNDATION</h2>
+            </div>
+
+            <div class="grid grid-3 mt-5">
+                <div class="trainer-card glass-card tilt-card">
+                    <div class="trainer-avatar-box" style="background: url('https://images.unsplash.com/photo-1567013127542-490d757e51fc?q=80&w=500&auto=format&fit=crop') center/cover;"></div>
+                    <div class="trainer-meta">
+                        <h3>Marcus Vance</h3>
+                        <span class="trainer-spec text-gold">Elite Hypertrophy & Pro Prep</span>
+                        <p class="text-muted mt-2">12+ Years professional structural conditioning. Multi-time IFBB Pro Men's Physique champion coach.</p>
+                        <div class="trainer-socials">
+                            <a href="#">TW</a><a href="#">IG</a><a href="#">LN</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="trainer-card glass-card tilt-card">
+                    <div class="trainer-avatar-box" style="background: url('https://images.unsplash.com/photo-1534352514800-47b2ff92e10c?q=80&w=500&auto=format&fit=crop') center/cover;"></div>
+                    <div class="trainer-meta">
+                        <h3>Seraphina Sterling</h3>
+                        <span class="trainer-spec text-red">Olympic Biomechanics Specialist</span>
+                        <p class="text-muted mt-2">Masters Degree in Exercise Sports Science. Specializes in multi-planar movement precision matrices.</p>
+                        <div class="trainer-socials">
+                            <a href="#">TW</a><a href="#">IG</a><a href="#">LN</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="trainer-card glass-card tilt-card">
+                    <div class="trainer-avatar-box" style="background: url('https://images.unsplash.com/photo-1594381898411-846e7d193883?q=80&w=500&auto=format&fit=crop') center/cover top;"></div>
+                    <div class="trainer-meta">
+                        <h3>Dorian Thorne</h3>
+                        <span class="trainer-spec text-gold">Kinesiology & Kinetic Conditioning</span>
+                        <p class="text-muted mt-2">High-performance anaerobic state programmer. Former national track athletic performance lead.</p>
+                        <div class="trainer-socials">
+                            <a href="#">TW</a><a href="#">IG</a><a href="#">LN</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. GYM GALLERY (All 6 Images Added Back) -->
+    <section id="gallery" class="gallery-section section-padding bg-secondary scroll-reveal">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-tag text-gradient">VISUAL SANCTUARY</span>
+                <h2 class="section-title">THE ARCHITECTURE EXPLORER</h2>
+                
+                <div class="gallery-filters mt-4">
+                    <button class="filter-btn active" data-filter="all">All Access</button>
+                    <button class="filter-btn" data-filter="gym">Gym Floor</button>
+                    <button class="filter-btn" data-filter="workout">High Intensity</button>
+                    <button class="filter-btn" data-filter="equipment">Precision Tech</button>
+                    <button class="filter-btn" data-filter="yoga">Zen Sanctuary</button>
+                    <button class="filter-btn" data-filter="cardio">Cardio Suite</button>
+                </div>
+            </div>
+
+            <div class="gallery-grid mt-5" id="galleryGrid">
+                <div class="gallery-item glass-card tilt-card" data-category="gym" style="background: url('https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=800&auto=format&fit=crop') center/cover;" onclick="openLightbox('Gym Floor Elite Zone Layout')">
+                    <div class="gallery-hover-label">View Area: Gym Floor Elite Zone</div>
+                </div>
+                <div class="gallery-item glass-card tilt-card" data-category="workout" style="background: url('https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=800&auto=format&fit=crop') center/cover;" onclick="openLightbox('Dynamic Power Cross Training Space')">
+                    <div class="gallery-hover-label">View Area: High Intensity Matrix</div>
+                </div>
+                <div class="gallery-item glass-card tilt-card" data-category="equipment" style="background: url('https://images.unsplash.com/photo-1576678927484-cc907957088c?q=80&w=800&auto=format&fit=crop') center/cover;" onclick="openLightbox('Custom Plate Loaded Heavy Iron Stacks')">
+                    <div class="gallery-hover-label">View Area: Precision Machinery</div>
+                </div>
+                <div class="gallery-item glass-card tilt-card" data-category="yoga" style="background: url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=800&auto=format&fit=crop') center/cover;" onclick="openLightbox('Circadian Soundproof Mind Sanctuary')">
+                    <div class="gallery-hover-label">View Area: Zen Sanctuary Studio</div>
+                </div>
+                <div class="gallery-item glass-card tilt-card" data-category="cardio" style="background: url('https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=800&auto=format&fit=crop') center/cover;" onclick="openLightbox('Slat Belt Endurance Virtual Track Deck')">
+                    <div class="gallery-hover-label">View Area: Advanced Cardio Suite</div>
+                </div>
+                <div class="gallery-item glass-card tilt-card" data-category="gym" style="background: url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=800&auto=format&fit=crop') center/cover;" onclick="openLightbox('Olympic Spec Powerlifting Bumper Vault')">
+                    <div class="gallery-hover-label">View Area: Competition Iron Room</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIGHTBOX OVERLAY -->
+    <div class="lightbox" id="lightboxOverlay" onclick="closeLightbox()">
+        <div class="lightbox-content glass-card" onclick="event.stopPropagation()">
+            <button class="lightbox-close" onclick="closeLightbox()">×</button>
+            <div class="lightbox-img-mock" id="lightboxTitle">Asset Title</div>
+            <p style="margin-top:15px; font-weight:300;" class="text-muted">Premium Space Environment Preview Asset</p>
+        </div>
+    </div>
+
+    <!-- 11. SUCCESS STORIES -->
+    <section class="success-section section-padding scroll-reveal">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-tag text-gradient">PROOF THEORIES</span>
+                <h2 class="section-title">BIOMETRIC TRANSFORMATION RECORDS</h2>
+            </div>
+
+            <div class="grid grid-2 mt-5 align-center">
+                <div class="transformation-card glass-card tilt-card text-center">
+                    <div class="before-after-container">
+                        <div class="transform-box-split">
+                            <div class="b-block">BEFORE<br><span style="font-size:12px; font-weight:300;">34% Body Fat</span></div>
+                            <div class="a-block">AFTER<br><span style="font-size:12px; font-weight:700; color:var(--accent);">11% Body Fat</span></div>
+                        </div>
+                    </div>
+                    <div class="transform-meta mt-3">
+                        <h3>Julian Vance Profile</h3>
+                        <div class="weight-lost-badge">- 24.5 kg Adipose Target</div>
+                        <p class="text-muted mt-2">"Utilizing the VORTEX progressive kinetic overload parameters completely salvaged my structural stability index post lower spine decompression repair workflows."</p>
+                    </div>
+                </div>
+
+                <div class="transformation-card glass-card tilt-card text-center">
+                    <div class="before-after-container">
+                        <div class="transform-box-split">
+                            <div class="b-block">BEFORE<br><span style="font-size:12px; font-weight:300;">Underconditioned</span></div>
+                            <div class="a-block">AFTER<br><span style="font-size:12px; font-weight:700; color:var(--primary);">+8kg Elite Density</span></div>
+                        </div>
+                    </div>
+                    <div class="transform-meta mt-3">
+                        <h3>Elena Rostova Profile</h3>
+                        <div class="weight-lost-badge">+ 8.2 kg Clean LBM</div>
+                        <p class="text-muted mt-2">"The precise structural accountability tracking and absolute control mechanisms provided inside the Standard plan reshaped my athletic approach to daily workflow energy distribution parameters."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. TESTIMONIALS SLIDER -->
+    <section id="testimonials" class="testimonials-section section-padding bg-secondary scroll-reveal">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-tag text-gradient">AUTHENTIC VOICE</span>
+                <h2 class="section-title">CHAMPIONS FEEDBACK LOG</h2>
+            </div>
+
+            <div class="slider-outer-wrapper mt-5 glass-card tilt-card">
+                <div class="testimonial-slider" id="testimonialSlider">
+                    <div class="testimonial-slide active">
+                        <div class="rating-stars">★★★★★</div>
+                        <p class="review-text">"The pure focus on absolute quality control across the facility space floor environment sets VORTEX miles past standard corporate wellness gyms. Absolute elite tier layout execution strategy."</p>
+                        <h4 class="reviewer-name">Gavin Masterson</h4>
+                        <span class="reviewer-title text-muted">Vortex Executive Member</span>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="rating-stars">★★★★★</div>
+                        <p class="review-text">"Nutritional support mapping architecture alone saved me countless recovery hours tracking performance optimization metrics. The atmosphere commands greatness from your mindset."</p>
+                        <h4 class="reviewer-name">Clarissa Wright</h4>
+                        <span class="reviewer-title text-muted">Athletic Performance Client</span>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="rating-stars">★★★★★</div>
+                        <p class="review-text">"Glassmorphism workspace clarity, state of the art sound isolation inside the zen studios, and high power recovery options are unmatched. Worth every absolute penny."</p>
+                        <h4 class="reviewer-name">Dr. Aris Vance</h4>
+                        <span class="reviewer-title text-muted">Biomedical Venture Partner</span>
+                    </div>
+                </div>
+                
+                <div class="slider-controls">
+                    <button class="slider-arrow" onclick="prevSlide()">◀</button>
+                    <button class="slider-arrow" onclick="nextSlide()">▶</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 13. GYM FACILITIES (All 8 Cards Added Back) -->
+    <section class="facilities-section section-padding scroll-reveal">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-tag text-gradient">INFRASTRUCTURE INFUSION</span>
+                <h2 class="section-title">THE ELITE COMFORT ECOSYSTEM</h2>
+            </div>
+
+            <div class="grid grid-4 mt-5">
+                <div class="facility-icon-card glass-card tilt-card text-center">
+                    <div class="f-icon text-gradient">🚗</div>
+                    <h3>Secure Priority Parking</h3>
+                    <p class="text-muted">Underground climate managed parking spaces equipped with immediate direct facility security elevators.</p>
+                </div>
+                <div class="facility-icon-card glass-card tilt-card text-center">
+                    <div class="f-icon text-gradient">🔒</div>
+                    <h3>Digital Lockers</h3>
+                    <p class="text-muted">Biometric RFID structural proximity wristband locks keeping secure encryption active.</p>
+                </div>
+                <div class="facility-icon-card glass-card tilt-card text-center">
+                    <div class="f-icon text-gradient">♨️</div>
+                    <h3>Nordic Steam Bath</h3>
+                    <p class="text-muted">Authentic volcanic hot rocks configuration keeping optimal baseline moisture values steady.</p>
+                </div>
+                <div class="facility-icon-card glass-card tilt-card text-center">
+                    <div class="f-icon text-gradient">🚿</div>
+                    <h3>Rainwater Showers</h3>
+                    <p class="text-muted">Multi-nozzle hyper pressure physiological temperature recovery spray arrays.</p>
+                </div>
+                <div class="facility-icon-card glass-card tilt-card text-center">
+                    <div class="f-icon text-gradient">🥤</div>
+                    <h3>WPI Protein Bar</h3>
+                    <p class="text-muted">Clean, accurate ingredient shakes customized and ready pre-ordered post-workout.</p>
+                </div>
+                <div class="facility-icon-card glass-card tilt-card text-center">
+                    <div class="f-icon text-gradient">🌐</div>
+                    <h3>Gigabit Free WiFi</h3>
+                    <p class="text-muted">Low latency synchronous signal structures to maintain business communication matrix fluidly.</p>
+                </div>
+                <div class="facility-icon-card glass-card tilt-card text-center">
+                    <div class="f-icon text-gradient">❄️</div>
+                    <h3>AC Filtration Hall</h3>
+                    <p class="text-muted">True HEPA continuous active scrubbing cycles processing optimal ambient oxygen air volumes.</p>
+                </div>
+                <div class="facility-icon-card glass-card tilt-card text-center">
+                    <div class="f-icon text-gradient">💼</div>
+                    <h3>Personal Safes</h3>
+                    <p class="text-muted">Heavy structural steel lockboxes available inside private tracking rows for high-value items.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 14. WEEKLY CLASS SCHEDULE -->
+    <section id="schedule" class="schedule-section section-padding bg-secondary scroll-reveal">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-tag text-gradient">TEMPORAL STRATEGY</span>
+                <h2 class="section-title">WEEKLY KINETIC FLOW SCHEDULE</h2>
+            </div>
+
+            <div class="responsive-table-container mt-5 glass-card tilt-card" style="padding:0; overflow:hidden;">
+                <table class="schedule-table">
+                    <thead>
+                        <tr>
+                            <th>Time Matrix Block</th>
+                            <th>Monday</th>
+                            <th>Tuesday</th>
+                            <th>Wednesday</th>
+                            <th>Thursday</th>
+                            <th>Friday</th>
+                            <th>Saturday</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>06:00 AM - 07:30 AM</strong></td>
+                            <td><span class="schedule-tag s-hiit">HIIT Blast</span><br>Marcus V.</td>
+                            <td><span class="schedule-tag s-yoga">Asana Flow</span><br>Seraphina</td>
+                            <td><span class="schedule-tag s-cross">CrossFit Core</span><br>Dorian T.</td>
+                            <td><span class="schedule-tag s-hiit">HIIT Blast</span><br>Marcus V.</td>
+                            <td><span class="schedule-tag s-yoga">Asana Flow</span><br>Seraphina</td>
+                            <td><span class="schedule-tag s-cardio">VO2 Max Run</span><br>Team Base</td>
+                        </tr>
+                        <tr>
+                            <td><strong>09:30 AM - 11:00 AM</strong></td>
+                            <td><span class="schedule-tag s-body">Hypertrophy Chest</span><br>Marcus V.</td>
+                            <td><span class="schedule-tag s-cardio">Endurance Track</span><br>Dorian T.</td>
+                            <td><span class="schedule-tag s-body">Posterior Chain</span><br>Marcus V.</td>
+                            <td><span class="schedule-tag s-cardio">Endurance Track</span><br>Dorian T.</td>
+                            <td><span class="schedule-tag s-body">Hypertrophy Arms</span><br>Marcus V.</td>
+                            <td><span class="schedule-tag s-cross">Saturday War</span><br>Elite Team</td>
+                        </tr>
+                        <tr>
+                            <td><strong>05:30 PM - 07:00 PM</strong></td>
+                            <td><span class="schedule-tag s-cross">CrossFit Engine</span><br>Dorian T.</td>
+                            <td><span class="schedule-tag s-body">Power Mechanics</span><br>Marcus V.</td>
+                            <td><span class="schedule-tag s-hiit">Metabolic Ignite</span><br>Team Base</td>
+                            <td><span class="schedule-tag s-cross">CrossFit Engine</span><br>Dorian T.</td>
+                            <td><span class="schedule-tag s-yoga">Deep Tissue Yin</span><br>Seraphina</td>
+                            <td><span class="schedule-tag bg-dark text-muted">Closed Event</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- 15. NUTRITION PLANS -->
+    <section class="nutrition-section section-padding scroll-reveal">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-tag text-gradient">FUEL CONTROL</span>
+                <h2 class="section-title">METABOLIC MACRO DEFENDERS</h2>
+            </div>
+
+            <div class="grid grid-4 mt-5">
+                <div class="nutrition-card glass-card tilt-card">
+                    <div class="nutri-badge bg-gold">MASS CALORIES</div>
+                    <h3>Weight Gain Blueprint</h3>
+                    <p class="text-muted mt-2">Targeted hyper calorie structures prioritizing complex glycemic indices and absolute nitrogen balance saturation profiles.</p>
+                    <ul class="nutri-list mt-3">
+                        <li>• 3,200+ Baseline Kcal Scale</li>
+                        <li>• 40% Clean Carbohydrates</li>
+                        <li>• Ideal for Ectomorph Frameworks</li>
+                    </ul>
+                </div>
+                <div class="nutrition-card glass-card tilt-card">
+                    <div class="nutri-badge bg-red">LIPID OXIDATION</div>
+                    <h3>Fat Loss Optimization</h3>
+                    <p class="text-muted mt-2">Hypo calorie structures engineered to optimize thyroid output curves while defending lean skeletal muscle retention profiles.</p>
+                    <ul class="nutri-list mt-3">
+                        <li>• Variable Caloric Deficit Engine</li>
+                        <li>• Elevated Thermal Protein Loading</li>
+                        <li>• Intermittent Glycogen Depletion</li>
+                    </ul>
+                </div>
+                <div class="nutrition-card glass-card tilt-card">
+                    <div class="nutri-badge bg-gold">HYPERTROPHY SPEC</div>
+                    <h3>Muscle Lean Accretion</h3>
+                    <p class="text-muted mt-2">Perfect nitrogen homeostasis balance designed to fuel pure skeletal micro-tear repair functions without cellular fluid bloat.</p>
+                    <ul class="nutri-list mt-3">
+                        <li>• Clean Isocaloric Fuel Curves</li>
+                        <li>• 2.4g Protein per Clean LBM Kg</li>
+                        <li>• High Essential Fatty Acid load</li>
+                    </ul>
+                </div>
+                <div class="nutrition-card glass-card tilt-card">
+                    <div class="nutri-badge bg-dark">MICRONUTRIENT</div>
+                    <h3>Healthy Vitality Fuels</h3>
+                    <p class="text-muted mt-2">High density polyphenol systems focusing entirely on reducing chronic systemic oxidation and boosting foundational immunological markers.</p>
+                    <ul class="nutri-list mt-3">
+                        <li>• Dense Plant Sourced Alkaloids</li>
+                        <li>• High Systemic Omega 3 Indices</li>
+                        <li>• Complete Gut Biome Protection</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 18. LATEST BLOG (All 4 Articles Added Back) -->
+    <section id="blog" class="blog-section section-padding bg-secondary scroll-reveal">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-tag text-gradient">INTELLECT MATRIX</span>
+                <h2 class="section-title">VORTEX PERFORMANCE JOURNAL</h2>
+            </div>
+
+            <div class="grid grid-4 mt-5">
+                <div class="blog-card glass-card tilt-card" style="padding:0;">
+                    <div class="blog-preview-placeholder" style="background: url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=500&auto=format&fit=crop') center/cover;"></div>
+                    <div class="blog-meta-data">
+                        <span class="blog-tag text-red">WORKOUT TIPS</span>
+                        <h3>Understanding Progressive Overload Mechanics</h3>
+                        <p class="text-muted">Why simple weight volume variance defeats arbitrary structural movement variations.</p>
+                        <a href="#contact" class="btn-text-link mt-3 block">Read Article ➔</a>
+                    </div>
+                </div>
+                <div class="blog-card glass-card tilt-card" style="padding:0;">
+                    <div class="blog-preview-placeholder" style="background: url('https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=500&auto=format&fit=crop') center/cover;"></div>
+                    <div class="blog-meta-data">
+                        <span class="blog-tag text-gold">NUTRITION STRAT</span>
+                        <h3>The True Myth of Fasted Cardio Systems</h3>
+                        <p class="text-muted">An analytical breakdown analyzing overall lipid breakdown rates matching standard substrate.</p>
+                        <a href="#contact" class="btn-text-link mt-3 block">Read Article ➔</a>
+                    </div>
+                </div>
+                <div class="blog-card glass-card tilt-card" style="padding:0;">
+                    <div class="blog-preview-placeholder" style="background: url('https://images.unsplash.com/photo-1576678927484-cc907957088c?q=80&w=500&auto=format&fit=crop') center/cover;"></div>
+                    <div class="blog-meta-data">
+                        <span class="blog-tag text-red">FITNESS SCIENCE</span>
+                        <h3>Peptide Chains & Cellular Tissue Repair</h3>
+                        <p class="text-muted">A deep review exploring natural amino signaling architecture pathways.</p>
+                        <a href="#contact" class="btn-text-link mt-3 block">Read Article ➔</a>
+                    </div>
+                </div>
+                <div class="blog-card glass-card tilt-card" style="padding:0;">
+                    <div class="blog-preview-placeholder" style="background: url('https://images.unsplash.com/photo-1554344728-77cf90d9ed26?q=80&w=500&auto=format&fit=crop') center/cover;"></div>
+                    <div class="blog-meta-data">
+                        <span class="blog-tag text-gold">MOTIVATION</span>
+                        <h3>Neurological Resiliency Strategy Vectors</h3>
+                        <p class="text-muted">How to systematically configure dopamine response metrics to sustain absolute physical output.</p>
+                        <a href="#contact" class="btn-text-link mt-3 block">Read Article ➔</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 19. FAQ SECTION -->
+    <section class="faq-section section-padding scroll-reveal">
+        <div class="container" style="max-width: 800px;">
+            <div class="text-center">
+                <span class="section-tag text-gradient">INFORMATION HUB</span>
+                <h2 class="section-title">FREQUENTLY ENCOUNTERED QUERIES</h2>
+            </div>
+
+            <div class="accordion-container mt-5">
+                <div class="accordion-item glass-card tilt-card">
+                    <div class="accordion-header">
+                        <h3>What is the minimum lock-in matrix term for memberships?</h3>
+                        <span class="accordion-icon text-gradient">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <p class="text-muted">We prioritize complete freedom. Our monthly membership matrices operate strictly on a month-to-month dynamic rolling contract framework. You may terminate auto-renew structures with a clean 7-day technical notice period before your next billing node event.</p>
+                    </div>
+                </div>
+                <div class="accordion-item glass-card tilt-card">
+                    <div class="accordion-header">
+                        <h3>Are complete medical assessments included in tier setups?</h3>
+                        <span class="accordion-icon text-gradient">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <p class="text-muted">Yes. Our Standard and VIP Ultra allocations include precise biomechanical kinetic mapping, body composition assessment tracking via localized multi-frequency spectrum scales, and complete baseline heart rate recovery parameter analysis loops.</p>
+                    </div>
+                </div>
+                <div class="accordion-item glass-card tilt-card">
+                    <div class="accordion-header">
+                        <h3>Can I pause my subscription framework during travel phases?</h3>
+                        <span class="accordion-icon text-gradient">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <p class="text-muted">Absolutely. VIP Ultra and Standard allocations allow full structural subscription freezes for up to a total of 60 cumulative days per single calendar year without encountering administrative overhead fee profiles.</p>
+                    </div>
+                </div>
+                <div class="accordion-item glass-card tilt-card">
+                    <div class="accordion-header">
+                        <h3>Is guest access authorized inside the VIP Isolation zones?</h3>
+                        <span class="accordion-icon text-gradient">+</span>
+                    </div>
+                    <div class="accordion-body">
+                        <p class="text-muted">VIP Isolation rows are engineered for distraction-free performance. Guest passes grant access to standard gym floors and group fitness spaces, preserving VIP zones exclusively for specific tier asset holders.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 20. CONTACT SECTION -->
+    <section id="contact" class="contact-section section-padding bg-secondary scroll-reveal">
+        <div class="container grid grid-2">
+            <div class="contact-form-side glass-card tilt-card">
+                <span class="section-tag text-gradient">INITIATE CONNECTION</span>
+                <h2>SECURE YOUR ASSIGNED INFRASTRUCTURE</h2>
+                <p class="text-muted mt-2">Submit data points below. A performance strategy architect will interface within 12 standard business hours.</p>
+                
+                <form class="mt-4" onsubmit="event.preventDefault(); alert('Transmission Successful. Your matrix strategy consultant has been notified.');">
+                    <div class="input-group">
+                        <label>Identified Full Name</label>
+                        <input type="text" required placeholder="e.g. Julian Vance">
+                    </div>
+                    <div class="input-group mt-3">
+                        <label>Secure Email Node Address</label>
+                        <input type="email" required placeholder="name@domain.com">
+                    </div>
+                    <div class="input-group mt-3">
+                        <label>Mobile Contact Connectivity Line</label>
+                        <input type="tel" required placeholder="+1 (555) 000-0000">
+                    </div>
+                    <div class="input-group mt-3">
+                        <label>Target Ambition Core Statement</label>
+                        <textarea rows="4" placeholder="Detail your physical objective limits, timeline metrics, or injury history profiles here..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary magnetic-btn shine-effect btn-glow mt-4 full-width">Transmit Strategy Request</button>
+                </form>
+            </div>
+
+            <div class="contact-info-side flex flex-column justify-between">
+                <div class="map-mock-container glass-card tilt-card">
+                    <div class="map-inner-placeholder">
+                        <span style="font-size:24px;">📍</span>
+                        <h4 class="mt-2 text-gradient">VORTEX GEOLOCATION ANCHOR</h4>
+                        <p class="text-muted" style="font-size:12px;">742 Luxury Performance Boulevard, Sector Elite, New York, NY</p>
+                    </div>
+                </div>
+
+                <div class="info-details-box glass-card tilt-card mt-3">
+                    <h3 class="text-gradient">DIRECT PRIORITY BACKCHANNELS</h3>
+                    <p class="text-muted mt-2">Immediate emergency voice connectivity vectors:</p>
+                    <div class="connectivity-buttons mt-3">
+                        <a href="https://wa.me/1234567890" target="_blank" class="btn btn-whatsapp magnetic-btn shine-effect">Direct WhatsApp Secure Stream</a>
+                        <a href="tel:+1234567890" class="btn btn-secondary mt-2 text-center block magnetic-btn shine-effect">Secure Priority Voice: +1 (234) 567-890</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 21. NEWSLETTER -->
+    <section class="newsletter-section section-padding text-center scroll-reveal">
+        <div class="container" style="max-width: 600px;">
+            <h2 class="text-gradient">INTEL BROADCAST STREAM</h2>
+            <p class="text-muted mt-2">Subscribe to ingest premium scientific sports asset drops, nutrition deep dives, and early VIP access windows.</p>
+            <div class="newsletter-form-container mt-4 glass-card tilt-card" style="padding:6px;">
+                <input type="email" id="newsEmail" placeholder="Enter secure communication email node" required>
+                <button class="btn btn-primary magnetic-btn shine-effect btn-glow" onclick="subscribeNewsletter()">Incorporate Node</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER POPUP OVERLAY INITIAL DISPLAY -->
+    <div class="news-popup" id="newsPopup">
+        <div class="news-popup-content glass-card">
+            <button class="news-popup-close" onclick="closePopup()">×</button>
+            <span style="font-size:40px;">🎁</span>
+            <h3 class="text-gradient">VIP INITIATION DECK INSIDE</h3>
+            <p class="text-muted mt-2">Claim a complimentary elite tier workout optimization profile assessment from Marcus Vance instantly.</p>
+            <input type="email" id="popupEmail" placeholder="Enter email node Address" class="mt-3" style="width:100%; padding:12px; background:#000; border:1px solid #333; color:#fff; border-radius:6px;">
+            <button class="btn btn-primary magnetic-btn shine-effect full-width mt-3" onclick="closePopup(); alert('Initiation file transmitted successfully.');">Download Digital Matrix Profile</button>
+        </div>
+    </div>
+
+    <!-- 22. PREMIUM FOOTER -->
+    <footer class="premium-footer">
+        <div class="container grid grid-4">
+            <div class="footer-col">
+                <h3 class="logo">VORTEX<span>.</span></h3>
+                <p class="text-muted mt-2">The ultimate luxurious biometric conversion space designed for champions seeking high threshold physical optimization metrics.</p>
+                <div class="footer-social-strip mt-3">
+                    <a href="#">FB</a><a href="#">IG</a><a href="#">YT</a><a href="#">LN</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>QUICK LINK ARCS</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home Base</a></li>
+                    <li><a href="#about">About Architecture</a></li>
+                    <li><a href="#programs">Training Workflows</a></li>
+                    <li><a href="#membership">Membership Access</a></li>
+                    <li><a href="#contact">Initiate Connection</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>PROGRAM VECTOR NODES</h4>
+                <ul class="footer-links">
+                    <li><a href="#programs">Hypertrophy Strength</a></li>
+                    <li><a href="#programs">Lipid Oxidation Focus</a></li>
+                    <li><a href="#programs">CrossFit High Intensity</a></li>
+                    <li><a href="#programs">Zen Sanctuary Yoga</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>OPERATIONAL METRICS</h4>
+                <p class="text-muted">Monday - Friday: 05:00 - 24:00</p>
+                <p class="text-muted">Saturday - Sunday: 06:00 - 22:00</p>
+                <h4 class="mt-3">ANCHOR ROUTE</h4>
+                <p class="text-muted">742 Luxury Performance Boulevard, New York, NY</p>
+            </div>
+        </div>
+        <div class="footer-bottom text-center container mt-5">
+            <p class="text-muted" style="font-size:12px;">&copy; 2026 VORTEX CLUB NETWORK. ALL ABSOLUTE STRUCTURAL RIGHTS RESERVED. ENGINEERED SIMULATED INFRASTRUCTURE.</p>
+        </div>
+    </footer>
+
+    <!-- STICKY FLOATING CTA CONTROLS -->
+    <div class="floating-cta-cluster">
+        <a href="https://wa.me/1234567890" target="_blank" class="float-btn float-wa magnetic-btn shine-effect" aria-label="WhatsApp Stream">💬</a>
+        <a href="tel:+1234567890" class="float-btn float-call magnetic-btn shine-effect" aria-label="Call Direct">📞</a>
+        <button id="backToTop" class="float-btn float-top magnetic-btn shine-effect" aria-label="Back to Top">▲</button>
+    </div>
+
+    <!-- Script Resource Link -->
+    <script src="script.js"></script>
+</body>
+</html>
